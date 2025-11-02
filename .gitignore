@@ -1,0 +1,9 @@
+# PICO-8 temporary or backup files
+*.bak
+*.p8~
+
+# macOS system junk
+.DS_Store
+
+# VS Code settings
+.vscode/
